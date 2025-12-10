@@ -278,6 +278,6 @@ jobs:
 
 ---
 
-**Codecov Dashboard:** https://app.codecov.io/gh/ronati/terraform-provider-typesense
+**Codecov Dashboard:** https://app.codecov.io/gh/danielmelogpi/terraform-provider-typesense
 
-**Go Report Card:** https://goreportcard.com/report/github.com/ronati/terraform-provider-typesense
+**Go Report Card:** https://goreportcard.com/report/github.com/danielmelogpi/terraform-provider-typesense

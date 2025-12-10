@@ -132,9 +132,9 @@ Added to README:
 - **Go Report Card** - Shows overall code quality grade
 
 ```markdown
-[![Tests](https://github.com/ronati/terraform-provider-typesense/actions/workflows/build-and-test.yml/badge.svg)](...)
-[![codecov](https://codecov.io/gh/ronati/terraform-provider-typesense/branch/master/graph/badge.svg)](...)
-[![Go Report Card](https://goreportcard.com/badge/github.com/ronati/terraform-provider-typesense)](...)
+[![Tests](https://github.com/danielmelogpi/terraform-provider-typesense/actions/workflows/build-and-test.yml/badge.svg)](...)
+[![codecov](https://codecov.io/gh/danielmelogpi/terraform-provider-typesense/branch/master/graph/badge.svg)](...)
+[![Go Report Card](https://goreportcard.com/badge/github.com/danielmelogpi/terraform-provider-typesense)](...)
 ```
 
 ---

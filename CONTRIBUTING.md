@@ -22,7 +22,7 @@ Thank you for your interest in contributing to the Terraform Typesense Provider!
 
 3. **Add upstream remote**:
    ```bash
-   git remote add upstream https://github.com/ronati/terraform-provider-typesense.git
+   git remote add upstream https://github.com/danielmelogpi/terraform-provider-typesense.git
    ```
 
 4. **Install dependencies**:

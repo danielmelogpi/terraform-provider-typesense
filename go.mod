@@ -1,4 +1,4 @@
-module ronati-terraform-typesense
+module danielmelogpi-terraform-typesense
 
 go 1.22
 

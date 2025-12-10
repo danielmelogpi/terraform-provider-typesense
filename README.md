@@ -4,9 +4,9 @@
 
   <br><br>
 
-  [![Tests](https://github.com/ronati/terraform-provider-typesense/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/ronati/terraform-provider-typesense/actions/workflows/build-and-test.yml)
-  [![codecov](https://codecov.io/gh/ronati/terraform-provider-typesense/branch/master/graph/badge.svg)](https://codecov.io/gh/ronati/terraform-provider-typesense)
-  [![Go Report Card](https://goreportcard.com/badge/github.com/ronati/terraform-provider-typesense)](https://goreportcard.com/report/github.com/ronati/terraform-provider-typesense)
+  [![Tests](https://github.com/danielmelogpi/terraform-provider-typesense/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/danielmelogpi/terraform-provider-typesense/actions/workflows/build-and-test.yml)
+  [![codecov](https://codecov.io/gh/danielmelogpi/terraform-provider-typesense/branch/master/graph/badge.svg)](https://codecov.io/gh/danielmelogpi/terraform-provider-typesense)
+  [![Go Report Card](https://goreportcard.com/badge/github.com/danielmelogpi/terraform-provider-typesense)](https://goreportcard.com/report/github.com/danielmelogpi/terraform-provider-typesense)
 </div>
 
 <hr>
@@ -21,14 +21,14 @@
 
 ## Building The Provider
 
-Clone repository to: `$GOPATH/src/github.com/ronati/terraform-provider-typesense`
+Clone repository to: `$GOPATH/src/github.com/danielmelogpi/terraform-provider-typesense`
 
 ```console
-$ mkdir -p $GOPATH/src/github.com/ronati; cd $GOPATH/src/github.com/ronati
-$ git clone git@github.com:ronati/terraform-provider-typesense
+$ mkdir -p $GOPATH/src/github.com/danielmelogpi; cd $GOPATH/src/github.com/danielmelogpi
+$ git clone git@github.com:danielmelogpi/terraform-provider-typesense
 Enter the provider directory and build the provider
 
-$ cd $GOPATH/src/github.com/ronati/terraform-provider-typesense
+$ cd $GOPATH/src/github.com/danielmelogpi/terraform-provider-typesense
 $ make build
 ```
 
@@ -80,7 +80,7 @@ This project uses [Conventional Commits](https://www.conventionalcommits.org/en/
 
 ```bash
 # Clone and setup
-git clone https://github.com/ronati/terraform-provider-typesense.git
+git clone https://github.com/danielmelogpi/terraform-provider-typesense.git
 cd terraform-provider-typesense
 npm install
 

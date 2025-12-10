@@ -1,7 +1,7 @@
 terraform {
   required_providers {
     typesense = {
-      source  = "ronati/typesense"
+      source  = "danielmelogpi/typesense"
       version = "1.0.0"
     }
   }
@@ -15,7 +15,7 @@ resource "typesense_collection" "test_collection" {
   fields {
     facet    = true
     index    = true
-    name     = "ronati_product_height_imp"
+    name     = "danielmelogpi_product_height_imp"
     optional = true
     type     = "string"
   }
@@ -44,7 +44,7 @@ resource "typesense_document" "test" {
 
   document = <<EOF
 {
-   "ronati_product_height_imp":"testValue1Updated5",
+   "danielmelogpi_product_height_imp":"testValue1Updated5",
    "test_field":"testValue2_2V4",
    "newField1":"newFieldValue1",
    "newField2":"newFieldValue2"

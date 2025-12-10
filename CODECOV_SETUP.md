@@ -205,7 +205,7 @@ gh secret list | grep CODECOV_TOKEN
 ```
 
 **Check Codecov Status:**
-- Go to https://app.codecov.io/gh/ronati/terraform-provider-typesense
+- Go to https://app.codecov.io/gh/danielmelogpi/terraform-provider-typesense
 - Check if builds are uploading
 
 ### Coverage Seems Wrong?
@@ -257,7 +257,7 @@ If it happens, Codecov may be running multiple times. Check workflow.
 
 Here's what a real comment looks like:
 
-> ## [Codecov](https://app.codecov.io/gh/ronati/terraform-provider-typesense/pull/123) Report
+> ## [Codecov](https://app.codecov.io/gh/danielmelogpi/terraform-provider-typesense/pull/123) Report
 > 
 > **Attention**: Patch coverage is `75.00%` with `3 lines` in your changes missing coverage. Please review.
 > 
@@ -303,6 +303,6 @@ Your PRs will now have beautiful coverage reports! 🎉
 - `CODECOV_SETUP.md` - This documentation
 
 **Links:**
-- Codecov Dashboard: https://app.codecov.io/gh/ronati/terraform-provider-typesense
+- Codecov Dashboard: https://app.codecov.io/gh/danielmelogpi/terraform-provider-typesense
 - Documentation: https://docs.codecov.com/
 - Support: https://about.codecov.io/support/

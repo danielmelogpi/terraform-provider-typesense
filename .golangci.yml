@@ -45,7 +45,7 @@ linters-settings:
     simplify: true
 
   goimports:
-    local-prefixes: ronati-terraform-typesense
+    local-prefixes: danielmelogpi-terraform-typesense
 
   misspell:
     locale: US

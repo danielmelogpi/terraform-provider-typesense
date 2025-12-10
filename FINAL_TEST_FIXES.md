@@ -219,7 +219,7 @@ Expected output:
 --- PASS: TestAccAliasResource_MultipleAliases
 ... (16 more tests passing)
 PASS
-ok      ronati-terraform-typesense/internal/provider
+ok      danielmelogpi-terraform-typesense/internal/provider
 ```
 
 🎉 **All 18 acceptance tests passing!**
